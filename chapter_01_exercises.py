@@ -38,7 +38,6 @@ print(f"Multiplication: {multiplication}")
 print(f"Division: {division}")
 print(f"Floor Division: {floor_division}")
 print(f"Modulus: {modulus}") 
-
 print(f"Exponentiation: {exponentiation}")
 
 # Exercise 4: String Practice
